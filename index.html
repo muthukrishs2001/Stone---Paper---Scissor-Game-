@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./index.css">
+    <title> Game </title>
+</head>
+<body>
+    <!-- overll dive -->
+     <main class="overall">
+        <!-- Game Title -->
+        <div class="top">
+            <h1> Stone🗿 - Paper📃 - Scissor✂️ </h1>
+        </div>
+        <!-- winner Slot -->
+        <div class="game_card">
+            <div class="winner">
+                <h3 id="who_win"> Who will win </h3>
+            </div>
+            <!-- game playing area -->
+            <div class="game_side">
+                <div class="player">
+                    <p> Me </p>
+                    <h1 id="you">  </h1>
+
+                </div>
+                <div class="vs">
+                    <h3> VS </h3>
+                </div>
+                <div class="player">
+                    <p> Computer </p>
+                    <h1 id="comp">  </h1>
+                </div>
+            </div>
+            <div class="but_side">
+                <button onclick="game_console('stone')"> ✊ Stone </button>
+                <button onclick="game_console('scissor')"> ✌️ Scissor </button>
+                <button onclick="game_console('paper')"> 🖐️ Paper </button>
+            </div>
+        </div>
+     </main>
+    <script src="./index.js"></script>
+</body>
+</html>

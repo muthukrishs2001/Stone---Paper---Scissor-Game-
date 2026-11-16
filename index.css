@@ -1,0 +1,204 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Rubik", sans-serif;
+    font-style: normal;
+}
+
+.overall {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: rgb(2, 2, 58);
+    padding: 20px;
+}
+
+.top {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.top h1 {
+    font-size: clamp(24px, 4vw, 50px);
+    font-weight: 650;
+    padding: 10px 15px;
+    color: rgb(255, 255, 255);
+}
+
+.game_card {
+    width: 100%;
+    max-width: 800px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+}
+
+.winner {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 60px;
+    text-align: center;
+}
+
+#who_win {
+    padding: 10px 20px;
+    font-weight: 650;
+    border: 1px solid rgba(92, 89, 89, 0.534);
+    font-size: clamp(18px, 2.5vw, 30px);
+    background-color: rgba(38, 38, 99, 0.322);
+    color: white;
+    border-radius: 10px;
+}
+
+.game_side {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap; /* Allows wrapping on smaller mobile screens */
+}
+
+.player {
+    height: 220px;
+    width: 220px;
+    background-color: rgba(38, 38, 99, 0.322);
+    border: 1px solid rgba(92, 89, 89, 0.534);
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.player h1 {
+    font-size: 70px;
+}
+
+.player p {
+    color: rgba(163, 154, 154, 0.7);
+    font-size: 22px;
+}
+
+.vs {
+    height: 60px;
+    width: 60px;
+    border-radius: 100%;
+    background-color: rgba(38, 38, 99, 0.322);
+    border: 1px solid rgba(92, 89, 89, 0.534);
+    color: rgba(255, 255, 255, 0.7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+}
+
+.but_side {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.but_side button {
+    background-color: rgba(38, 38, 99, 0.322);
+    border: 1px solid rgba(92, 89, 89, 0.534);
+    color: white;
+    height: 80px;
+    width: 100px;
+    border-radius: 10px;
+    font-size: 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    cursor: pointer;
+    transition: 0.3s ease-in-out;
+}
+
+.but_side button span:first-child {
+    font-size: 28px;
+}
+
+.but_side button:hover {
+    background-color: rgba(58, 58, 129, 0.5);
+    border-color: rgba(255, 255, 255, 0.5);
+}
+
+.but_side button:active {
+    transform: scale(0.9);
+}
+
+/* RESPONSIVE MEDIA QUERIES */
+
+/* Tablets (max-width: 768px) */
+@media (max-width: 768px) {
+    .game_side {
+        gap: 15px;
+    }
+    .player {
+        height: 180px;
+        width: 160px;
+    }
+    .player h1 {
+        font-size: 55px;
+    }
+    .player p {
+        font-size: 18px;
+    }
+    .vs {
+        height: 45px;
+        width: 45px;
+        font-size: 14px;
+    }
+}
+
+/* Small Mobile Phones (max-width: 480px) */
+@media (max-width: 480px) {
+    .overall {
+        padding: 10px;
+    }
+    .game_side {
+        flex-direction: row;
+        gap: 10px;
+    }
+    .player {
+        height: 150px;
+        width: 130px;
+        gap: 10px;
+    }
+    .player h1 {
+        font-size: 45px;
+    }
+    .player p {
+        font-size: 16px;
+    }
+    .but_side button {
+        height: 70px;
+        width: 90px;
+        font-size: 14px;
+    }
+    .but_side button span:first-child {
+        font-size: 22px;
+    }
+}
